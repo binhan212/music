@@ -1,0 +1,11 @@
+.env
+.next/
+coverage/
+docs/
+node_modules/
+next-env.d.ts
+plan/
+playwright-report/
+prisma/migrations/
+pnpm-lock.yaml
+test-results/
